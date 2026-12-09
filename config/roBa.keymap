@@ -294,7 +294,7 @@
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
             tapping-term-ms = <400>; // 連打を判定する時間（ミリ秒）
-            bindings = <&kp LANG2>, <&kp LANG1>;
+            bindings = <&kp LANG2>, <&kp LANG1>, <&kp LC(LA(SPACE));
 
             // 1回目でLANG2、2回目でLANG1
         };
